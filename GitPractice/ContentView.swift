@@ -11,6 +11,7 @@ struct ContentView: View {
     var body: some View {
         VStack {
      Text ("change 1")
+            Text ("change 2")
         }
         .padding()
     }
